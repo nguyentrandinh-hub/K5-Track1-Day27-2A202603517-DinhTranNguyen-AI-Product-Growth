@@ -9,41 +9,38 @@ Cách làm: [docs/06](../docs/06-tram-4-luat.md). Khuôn: **NẾU** chỉ số v
 - Vế KHÔNG THÌ: phản xạ đầu tiên của bạn khi đèn này đỏ, viết thành điều cấm.
 - Dòng `VÀ` tuỳ chọn: không cần thì xoá dòng đó.
 
-## Luật 1 · <!-- TODO: id chỉ số, thêm ⏹ nếu là luật ngừng -->
-- NẾU: <!-- TODO: id, phép so sánh, ngưỡng bằng số -->
-- TRONG: <!-- TODO: bao lâu (2 tuần, 2 đợt liên tiếp …) hoặc trên bao nhiêu khách -->
-- VÀ: <!-- tuỳ chọn: mẫu đủ lớn, ví dụ "mỗi đợt ≥ … người" -->
-- THÌ: <!-- TODO: động từ + việc cụ thể làm được sáng thứ Hai tới -->
-- KHÔNG THÌ: <!-- TODO: điều bị cấm -->
+## Luật 1 · L1 ⏹
+- NẾU: L1 < 30%
+- TRONG: 2 tuần liên tiếp
+- VÀ: có ít nhất 5 nhà xe đã ký đủ 30 ngày trong mẫu
+- THÌ: Dừng chạy chiến dịch ký mới qua nền tảng, cử 1 người gọi trực tiếp cho 5 nhà xe chưa kích hoạt để gỡ vướng cài đặt hotline trong tuần này
+- KHÔNG THÌ: Không ký thêm nhà xe mới qua đối tác nền tảng chỉ để lấy số lượng hợp đồng
 
-## Luật 2 · <!-- TODO -->
-- NẾU: <!-- TODO -->
-- TRONG: <!-- TODO -->
-- VÀ: <!-- tuỳ chọn -->
-- THÌ: <!-- TODO -->
-- KHÔNG THÌ: <!-- TODO -->
+## Luật 2 · L2
+- NẾU: L2 > 60 ngày
+- TRONG: 2 đợt onboarding liên tiếp
+- THÌ: Rút gọn quy trình tích hợp xuống còn 1 buổi cài đặt trực tiếp cùng kỹ thuật nhà xe trong 48 giờ sau khi ký
+- KHÔNG THÌ: Không gửi tài liệu hướng dẫn tự cài đặt rồi chờ nhà xe tự làm
 
-## Luật 3 · <!-- TODO -->
-- NẾU: <!-- TODO -->
-- TRONG: <!-- TODO -->
-- VÀ: <!-- tuỳ chọn -->
-- THÌ: <!-- TODO -->
-- KHÔNG THÌ: <!-- TODO -->
+## Luật 3 · O1 ⏹
+- NẾU: O1 > 420đ/phút
+- TRONG: 2 tuần liên tiếp
+- VÀ: tổng lưu lượng từ 1.000 phút/tuần trở lên
+- THÌ: Ngừng dùng mô hình LLM/TTS đắt tiền cho câu chào và xác nhận đơn giản, chuyển sang file âm thanh dựng sẵn hoặc model nhẹ hơn
+- KHÔNG THÌ: Không giảm giá cho nhà xe hay bù lỗ bằng cách tăng giới hạn phút miễn phí
 
-## Luật 4 · <!-- TODO -->
-- NẾU: <!-- TODO -->
-- TRONG: <!-- TODO -->
-- VÀ: <!-- tuỳ chọn -->
-- THÌ: <!-- TODO -->
-- KHÔNG THÌ: <!-- TODO -->
+## Luật 4 · O2
+- NẾU: O2 > 60%
+- TRONG: 2 tuần liên tiếp
+- THÌ: Giới hạn việc làm tính năng riêng cho nhà xe lớn nhất và chuyển 70% thời gian sales sang chốt 3 nhà xe quy mô vừa khác
+- KHÔNG THÌ: Không tiếp tục dồn toàn bộ nguồn lực kỹ thuật để tùy biến riêng theo yêu cầu của một nhà xe duy nhất
 
-## Luật 5 · <!-- TODO -->
-- NẾU: <!-- TODO -->
-- TRONG: <!-- TODO -->
-- VÀ: <!-- tuỳ chọn -->
-- THÌ: <!-- TODO -->
-- KHÔNG THÌ: <!-- TODO -->
+## Luật 5 · G1
+- NẾU: G1 < 30%
+- TRONG: 1 tháng chốt sổ
+- THÌ: Đàm phán lại tỷ lệ chia doanh thu hoặc áp dụng giá giờ cao điểm với nền tảng cho các hợp đồng ký mới từ tháng sau
+- KHÔNG THÌ: Không chạy khuyến mãi hoàn tiền hay mở rộng quảng cáo khi biên lãi gộp đang dưới ngưỡng an toàn
 
 ## Guardrail
 
-- <!-- TODO: chỉ số nào không được xấu đi khi bạn đẩy chỉ số nào, ở mức nào. Ví dụ dạng: "Khi đẩy [chỉ số chính] lên, [chỉ số khác] không được vượt [mức]; vượt thì thay đổi đó không tính là thắng." -->
+- Khi đẩy sản lượng phút đàm thoại (G2) và giảm chi phí AI mỗi phút (O1) xuống, tỷ lệ cuộc gọi phải chuyển sang nhân viên nhà xe hoặc khách tự cúp máy giữa chừng không được vượt quá 15%; nếu vượt 15% thì thay đổi đó không tính là thắng và phải hoàn nguyên.
